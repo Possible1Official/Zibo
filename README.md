@@ -13,8 +13,6 @@ On top of the main PCB sits a Raspberry Pi Compute Module 5 which acts as the co
 
 <img src="images/PCB.PNG">
 
-[R23G schematic]
-
 ## Where things are
 
 ### CAD:
