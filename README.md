@@ -38,4 +38,5 @@ Within the [Pico](firmware/pico/) and [CM5](firmware/pi/) directories are initia
 Using MuJoCo, I was been able to turn Zibo 90° left, 90° right and 50° up. I have also tested the 45° up position of the head which luckily didn't hit anything.
 
 ---
-***A quick note, I haven't attached any other format file for CAD because I am using OnShape and I don't think it has a native file format like F3D(for Fusion).***
+***A quick note, I haven't attached any other format file for CAD because I am using OnShape and I don't think it has a native file format like F3D(for Fusion).
+One more thing, the image at Zibo/images/bgless_mini-zibo.png is just for illustrative purpose and actually it a 3D printed mini keychain version of this original project***
