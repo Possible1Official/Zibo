@@ -1,0 +1,90 @@
+{
+  "name": "Zibo R23G First Article",
+  "owner_uuid": "26800001de3d492081266a2fb2a4cc9d",
+  "creator_uuid": "26800001de3d492081266a2fb2a4cc9d",
+  "created_at": "2026-11-26 21:45:13",
+  "updated_at": "2026-11-26 21:45:13",
+  "modifier_uuid": "26800001de3d492081266a2fb2a4cc9d",
+  "content": "R23F copper unchanged; SYS_5V monitor divider and display inductor procurement metadata updated.",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "7680c4f3e7ad4516",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "95da0bd58e644b25": {
+        "uuid": "95da0bd58e644b25",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "039c099af4937916": {
+        "uuid": "039c099af4937916",
+        "name": "Schematic1",
+        "board": "95da0bd58e644b25",
+        "source": "",
+        "version": "1796156611422",
+        "updateTime": 1796156611422
+      }
+    },
+    "sheets": {
+      "7680c4f3e7ad4516": {
+        "uuid": "7680c4f3e7ad4516",
+        "title": "P1",
+        "schematic_uuid": "039c099af4937916",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796156611422",
+        "updateTime": 1796156611422
+      }
+    },
+    "pcbs": {
+      "33f9c7176c4238f9": {
+        "uuid": "33f9c7176c4238f9",
+        "title": "PCB1",
+        "board": "95da0bd58e644b25",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796157397612",
+        "updateTime": 1796157397612
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "26800001de3d492081266a2fb2a4cc9d"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "7680c4f3e7ad4516",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
