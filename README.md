@@ -19,6 +19,7 @@ On top of the main PCB sits a Raspberry Pi Compute Module 5 which acts as the co
 
 [STEP](cad/Zibo_STEP.step) and [Parasolid](cad/Zibo_Parasolid.x_t) files both contain detailed models of the body, PCB and electronics. The PCB model is for assessment of fit only.
 <img src="images/Capture(1).png">
+Here is the OnShape link to the document: https://cad.onshape.com/documents/f978c6c8f4b6d86b337e2556/w/15b3bb850eae0cdfcd613dd1/e/d1e3fcdc7d9118df059c9b33
 
 ### PCB:
 
